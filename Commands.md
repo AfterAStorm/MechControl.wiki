@@ -33,7 +33,7 @@ Any argument not stated here will be explained in the command's description.
   * > **NOTE:** This is **REQUIRED** for leg/arm custom data configurations to take effect; *alternatively use setup mode*
   * > **NOTE:** For the programmable block's custom data, a reload or recompile is required; *alternatively use setup mode*
 * `autorename [placeholder]`
-  * Rename all leg blocks based on a placeholder, [read more here.](https://github.com/AfterAStorm/AfterRichPresence/wiki/Autorename)
+  * Rename all leg blocks based on a placeholder, [read more here.](https://github.com/AfterAStorm/MechControl/wiki/Autorename)
 * `autotag`
   * Attempts to find all hips, knees, etc. automatically based on the programmable block's current grid, useful for spiders
 * `autotype <type>`
