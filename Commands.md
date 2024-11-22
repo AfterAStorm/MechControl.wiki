@@ -66,7 +66,9 @@ Any argument not stated here will be explained in the command's description.
 ### Settings
 
 * `stepspeed [value]`
-  * Change walkspeed
+  * Change walk speed
+* `crouchspeed [value]`
+  * Change crouch speed
 * `lean [value]`
   * Change both standing and acceleration lean
 * `standinglean [value]`
