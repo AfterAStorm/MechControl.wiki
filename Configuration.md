@@ -92,17 +92,21 @@ Here is a list of all configurations and their settings. Values wrapped in (pare
     * 3 = Spideroid
     * 4 = Crab
     * 5 = Digitigrade
-* 🔒 `HipOffsets`
-* 🔒 `KneeOffsets`
-* 🔒 `FootOffsets`
-* 🔒 `QuadOffsets`
+* 🔒 `HipOffsets` (0)
+* 🔒 `KneeOffsets` (0)
+* 🔒 `FootOffsets` (0)
+* 🔒 `QuadOffsets` (0)
   * Specifies leg-specific offsets for all associated joints
-* ✏ `WalkSpeed`
+* ✏ `StepLength` (1)
+  * How far the leg steps forwards/backwards, acts as a multiplier
+* ✏ `StepHeight` (1)
+  * How far the leg lifts up, acts as a multiplier
+* ✏ `WalkSpeed` (1)
   * Change how fast the legs walk, to change all at once, use Walk
-* ✏ `CrouchSpeed`
+* ✏ `CrouchSpeed` (1)
   * Change how fast the legs crouch
-* 🔒 `ThighLength`
-* 🔒 `CalfLength`
+* 🔒 `ThighLength` (2.5)
+* 🔒 `CalfLength` (2.5)
   * Change thigh and calf lengths, used in inverse kinematic calculations
     * > **EXPERIMENTAL:** Set it to 0 to automatically find it
 
