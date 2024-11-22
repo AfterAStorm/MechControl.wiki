@@ -102,9 +102,9 @@ Here is a list of all configurations and their settings. Values wrapped in (pare
 * ✏ `StepHeight` (1)
   * How far the leg lifts up, acts as a multiplier
 * ✏ `WalkSpeed` (1)
-  * Change how fast the legs walk, to change all at once, use Walk
+  * Change how fast the legs walk, to change all at once, use the global WalkCycleSpeed setting, acts as a multiplier
 * ✏ `CrouchSpeed` (1)
-  * Change how fast the legs crouch
+  * Change how fast the legs crouch, acts as a multiplier
 * 🔒 `ThighLength` (2.5)
 * 🔒 `CalfLength` (2.5)
   * Change thigh and calf lengths, used in inverse kinematic calculations
