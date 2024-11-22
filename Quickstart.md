@@ -1,0 +1,23 @@
+![Mech Quickstart](https://raw.githubusercontent.com/AfterAStorm/MechControl/refs/heads/master/Images/mech-animation-quickstart.gif)
+
+## Overview
+
+This guide will help you get started using MCS (MechControlScript).
+
+## Concepts
+
+MCS conceptualizes how legs work into "leg groups", where leg groups contain left and right legs.
+
+These leg groups all have a number, or id, to be referenced by, as well as their own [configurations](https://github.com/AfterAStorm/MechControl/wiki/Configuration).
+
+Specifying block tags is explained in [blocks & tags](https://github.com/AfterAStorm/MechControl/wiki/Blocks-&-Tags#leg-groups).  
+Some examples include:
+* `HR1+` > A right hip in group 1
+* `HL+` > A left hip in group 1
+* `QR-` > An inverted right quad in group 1
+* `KL2+` > A left knee in group 2
+* `FR3-` > An inverted foot in group 3
+
+## Example
+
+This section is unfinished, please come back later!
