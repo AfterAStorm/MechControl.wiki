@@ -1,4 +1,4 @@
-## Welcome to the MechControl wiki!
+![Mech Engineers](https://raw.githubusercontent.com/AfterAStorm/MechControl/refs/heads/master/Images/mech-animation-compressed.gif)
 
 To get started with your mech creating adventures...
 
