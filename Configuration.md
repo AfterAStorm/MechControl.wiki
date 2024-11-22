@@ -2,6 +2,8 @@
 
 Configurations are the one and only way to customize your mech and the script that controls it.
 
+> **IMPORTANT:** For changes to take effect, you must run the [reload](https://github.com/AfterAStorm/MechControl/wiki/Commands#:~:text=more%20performance%20heavy-,reload,-Reload%20all%20the) command or use [setup mode](https://github.com/AfterAStorm/MechControl/wiki/Commands#:~:text=Setup%20%26%20Utilities-,setup,-%5Btoggle%5D)
+
 There is currently 3 different kinds of configurations:
 * Global
   * This is script wide and is held within the programmable block's Custom Data
@@ -11,7 +13,7 @@ There is currently 3 different kinds of configurations:
   * This is per arm joint and is held within the arm joint
     * > **NOTE:** In the main script, arms have no extra configuration; use the [addon](https://github.com/AfterAStorm/AfterRichPresence/wiki/Addon) for more options
 
-Please note that most of these settings are changeable during use with [commands](https://github.com/AfterAStorm/MechControl/wiki/Commands).
+Please note that most of these settings are changeable with [commands](https://github.com/AfterAStorm/MechControl/wiki/Commands) (do not save after reload).
 
 ## Syntax
 
