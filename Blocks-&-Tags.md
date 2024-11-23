@@ -53,9 +53,9 @@ Each leg group has it's own configuration that includes leg type, offsets, and e
 
 ### Timerblocks
 
-* ⏰ `TB:<event>:[specific]`
+* ⏰ `tb:<event>:[specific]`
 
-For timerblocks, there is events you can listen for, and are all [detailed here](https://github.com/AfterAStorm/MechControl/wiki/Timerblocks).
+For timer blocks, there is events you can listen for, and are all [detailed here](https://github.com/AfterAStorm/MechControl/wiki/Timerblocks).
 
 ### Miscellaneous
 
