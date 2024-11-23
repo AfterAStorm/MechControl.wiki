@@ -28,6 +28,7 @@ Each leg group has it's own configuration that includes leg type, offsets, and e
 🌌 - Rotor + Gyroscope or standalone Gyroscope
 🪐 - Gyroscope
 🚀 - Thruster
+⏰ - Timerblock
 🧲 - Magnetic plate / Landing gear
 
 ### Legs
@@ -49,6 +50,12 @@ Each leg group has it's own configuration that includes leg type, offsets, and e
 * 🌌 `gp` (pitch / elevation)
 * 🌌 `gr` (roll)
 * 🪐 `gg` (3 axis)
+
+### Timerblocks
+
+* ⏰ `TB:<event>:[specific]`
+
+For timerblocks, there is events you can listen for, and are all [detailed here](https://github.com/AfterAStorm/MechControl/wiki/Timerblocks).
 
 ### Miscellaneous
 
