@@ -2,8 +2,7 @@
 
 Timerblocks let you listen for events, such as when the mech starts or stops walking.
 
-The format for timer block tags is `tb:event:subevent` 
-Sub-events are optional
+The format for timer block tags is `tb:event:subevent` (Sub-events are optional)
 
 ## Events
 
