@@ -18,6 +18,20 @@ Some examples include:
 * `KL2+` > A left knee in group 2
 * `FR3-` > An inverted foot in group 3
 
-## Example
+## Examples
+
+These examples will provide you with some basis of how to setup a mech.
+
+---
+
+### Basic Leg
+
+This example shows the tags of a right leg.
+
+![Right Leg Image](https://raw.githubusercontent.com/AfterAStorm/MechControl/refs/heads/master/Images/tutorial/human-right-tags-1.png)
+
+---
+
+### Message
 
 This section is unfinished, please come back later!
