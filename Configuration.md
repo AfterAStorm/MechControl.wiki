@@ -83,6 +83,11 @@ Here is a list of all configurations and their settings. Values wrapped in (pare
 * 🔒 `RemoteControlName` (auto)
   * If not auto, specify a remote control, otherwise pick the main remote control
 
+#### Debug
+
+* 🔒 `ShowStats` (false)
+  * Show runtime statistics in programmable block echo
+
 ---
 
 ### Leg
