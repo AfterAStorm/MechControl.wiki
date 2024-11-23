@@ -26,9 +26,18 @@ These examples will provide you with some basis of how to setup a mech.
 
 ### Basic Leg
 
-This example shows the tags of a right leg.
+This example shows the tags of a right humanoid leg.
 
 ![Right Leg Image](https://raw.githubusercontent.com/AfterAStorm/MechControl/refs/heads/master/Images/tutorial/human-right-tags-1.png)
+
+---
+
+### Crab Leg
+
+This example shows the tags of a left crab leg.
+
+![Left Crab Leg Extended](https://raw.githubusercontent.com/AfterAStorm/MechControl/refs/heads/master/Images/tutorial/crab-left-tags-1.png)
+![Left Crab Leg](https://raw.githubusercontent.com/AfterAStorm/MechControl/refs/heads/master/Images/tutorial/crab-left-tags-2.png)
 
 ---
 
