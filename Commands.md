@@ -35,7 +35,8 @@ Any argument not stated here will be explained in the command's description.
 * `autorename [placeholder]`
   * Rename all leg blocks based on a placeholder, [read more here.](https://github.com/AfterAStorm/MechControl/wiki/Autorename)
 * `autotag`
-  * Attempts to find all hips, knees, etc. automatically based on the programmable block's current grid, useful for spiders
+  * ~~Attempts to find all hips, knees, etc. automatically based on the programmable block's current grid, useful for spiders~~
+  * Currently: find all knees/feet/quads based on hips
 * `autotype <type>`
   * Automatically retype all legs, want to switch to Chicken walker? Use `autotype 2`
 
