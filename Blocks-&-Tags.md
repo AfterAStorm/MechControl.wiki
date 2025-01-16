@@ -38,6 +38,7 @@ Each leg group has it's own configuration that includes leg type, offsets, and e
 * 🔄 `f`oot
 * 🔄 `q`uad
   * For 4 pieced mechs such as spiders or digitigrade
+* 🔄 `s`trafe
 
 ### Arms
 
