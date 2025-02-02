@@ -39,7 +39,7 @@ Here is a list of all configurations and their settings. Values wrapped in (pare
 
 #### Mech
 
-* ✏ `StandingHeight` (.95)
+* ✏ `StandingHeight` (1)
   * This changes how high the legs stand, acts as a multiplier
 * ✏ `ThrusterBehavior` (Override)
   * This changes [jetpack](https://github.com/AfterAStorm/MechControl/wiki/Jetpack) behavior, valid values are **Override** and **Hover**
@@ -50,7 +50,7 @@ Here is a list of all configurations and their settings. Values wrapped in (pare
 
 #### Walking
 
-* ✏ `WalkCycleSpeed` (1)
+* ✏ `WalkCycleSpeed` (2)
   * How fast the mech walks, acts as a multiplier
 * ✏ `CrouchSpeed` (1)
   * How fast the mech crouches, acts as a multiplier
