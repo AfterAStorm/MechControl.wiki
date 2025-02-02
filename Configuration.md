@@ -8,7 +8,7 @@ There is currently 3 different kinds of configurations:
 * Global
   * This is script wide and is held within the programmable block's Custom Data
 * Leg
-  * This is per leg group and is held within any of the leg's blocks
+  * This is per leg group and is held within any of the leg block's Custom Data
 * Arm
   * This is per arm joint and is held within the arm joint
     * > **NOTE:** In the main script, arms have no extra configuration; use the [addon](https://github.com/AfterAStorm/MechControl/wiki/Addon) for more options
