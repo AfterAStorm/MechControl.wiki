@@ -14,6 +14,6 @@ The stators (a stator is the stationary part, a rotor is the spinning part), ex:
 
 The stators **MUST** have a parallel rotational axis (see example/image 2)
 
-![Left Crab Leg Extended](https://raw.githubusercontent.com/AfterAStorm/MechControl/refs/heads/master/Images/tutorial/hydraulic-example-1.png)
+![Hydraulic Piston Connected With Rotors](https://raw.githubusercontent.com/AfterAStorm/MechControl/refs/heads/master/Images/tutorial/hydraulic-example-1.png)
 
-![Left Crab Leg Extended](https://raw.githubusercontent.com/AfterAStorm/MechControl/refs/heads/master/Images/tutorial/hydraulic-example-2.png)
+![Hydraulic Rotors Showing Parallel Rotational Axis](https://raw.githubusercontent.com/AfterAStorm/MechControl/refs/heads/master/Images/tutorial/hydraulic-example-2.png)
