@@ -10,6 +10,8 @@ Most of the options support percentages (%) and meters (m), ex:
 
 The percentages are all based on the leg's capabilities, for example, the StandingHeight is based upon how far the leg can extend:
 
+> **NOTE:** The "legs capabilities" ***DO NOT*** account for hinge limits!
+
 > **NOTE:** Values can be negative or go over 100%, they are not bounded!
 
 ![Maximum Height and Standing Height Showcase](https://raw.githubusercontent.com/AfterAStorm/MechControl/refs/heads/master/Images/tutorial/standingheight-1.gif)
