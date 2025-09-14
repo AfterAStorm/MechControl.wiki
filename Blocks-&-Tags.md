@@ -2,12 +2,13 @@
 
 Blocks are, of course blocks. MCS finds these so called blocks based on a "tagging" system, usually denoted as such:
 
-`<type>[side][group][+/-]`
+`<type>[side][group]<+/->`
 
 * A type is a variety of joint (or block), such as a: hip, knee, etc.
 * A side is left or right, abbreviated as L or R.
 * A group is a number defining a leg group, 1 by default if left empty.
 * A +/- provides a way to invert joints, useful for hinges or rotors placed untraditionally.
+  * > **NOTE:** This is required! It's also used as a "distinguisher" between other block names/tags
 
 ## Leg Groups
 
@@ -30,6 +31,8 @@ Each leg group has it's own configuration that includes leg type, offsets, and e
 🚀 - Thruster
 ⏰ - Timerblock
 🧲 - Magnetic plate / Landing gear
+📷 - Camera
+💪 - Piston
 
 ### Legs
 
@@ -42,8 +45,15 @@ Each leg group has it's own configuration that includes leg type, offsets, and e
 
 ### Arms
 
-* 🔄 `ap` (arm pitch)
-* 🔄 `ay` (arm yaw)
+* 🔄 `ap` (arm pitch, mouse up/down)
+* 🔄 `ay` (arm yaw, mouse left/right)
+
+### Thrusters & VTOL
+
+* 🚀 `th`ruster
+* 🔄 `vy` (vtol yaw)
+* 🔄 `vp` (vtol pitch)
+* 🔄 `vr` (vtol roll)
 
 ### Stabilization
 
@@ -61,4 +71,6 @@ For timer blocks, there is events you can listen for, and are all [detailed here
 ### Miscellaneous
 
 * 🔄 `tt` (torso twist)
-* 🚀 `th`ruster
+* 📷 `c`amera
+* 💪 `hy`draulic (pistons)
+* 🧲 `m`agnet (unused)
