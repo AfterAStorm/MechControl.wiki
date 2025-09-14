@@ -11,7 +11,6 @@ There is currently 3 different kinds of configurations:
   * This is per leg group and is held within any of the leg block's Custom Data
 * Arm
   * This is per arm joint and is held within the arm joint
-    * > **NOTE:** In the main script, arms have no extra configuration; use the [addon](https://github.com/AfterAStorm/MechControl/wiki/Addon) for more options
 
 Please note that most of these settings are changeable with [commands](https://github.com/AfterAStorm/MechControl/wiki/Commands) (do not save after reload).
 
@@ -23,7 +22,7 @@ key = value
 
 ## Configurations
 
-Here is a list of all configurations and their settings. Values wrapped in (parenthesis) are the defaults.
+Here is a list of all configurations and their settings. Values wrapped in (parenthesis) are the [commands](https://github.com/AfterAStorm/MechControl/wiki/Commands) to edit them.
 
 ✏ - Changeable with commands
 🔒 - Not changeable with commands
@@ -34,44 +33,24 @@ Here is a list of all configurations and their settings. Values wrapped in (pare
 
 #### Controls
 
-* 🔒 `ReverseTurnControls` (false)
+* 🔒 `ReverseTurnControls`
   * This switches the strafe and turn keybinds, [keybinds are referenced here](https://github.com/AfterAStorm/MechControl/wiki/Controls)
-
-#### Mech
-
-* ✏ `StandingHeight` (1)
-  * This changes how high the legs stand, acts as a multiplier
-* ✏ `ThrusterBehavior` (Override)
-  * This changes [jetpack](https://github.com/AfterAStorm/MechControl/wiki/Jetpack) behavior, valid values are **Override** and **Hover**
-* ✏ `StandingLean` (0)
-  * Changes how far the mech "leans" while idle
-* ✏ `AccelerationLean` (0)
-  * Changes how far the mech "leans" while walking
-
-#### Walking
-
-* ✏ `WalkCycleSpeed` (2)
-  * How fast the mech walks, acts as a multiplier
-* ✏ `CrouchSpeed` (1)
-  * How fast the mech crouches, acts as a multiplier
-* ✏ `AutoHalt` (true)
+* ✏ `AutoHalt` (autohalt)
   * Should the mech automatically stop when no input is being pressed
 
 #### Joints
 
-* 🔒 `AccelerationMultiplier` (1)
-* 🔒 `DecelerationMultiplier` (1.5)
+* 🔒 `AccelerationMultiplier`
+* 🔒 `DecelerationMultiplier`
   * Both change how fast the mech accelerates/decelerates, acts as a multiplier
-* 🔒 `MaxRPM` (...)
-  * The maximum RPM of all rotors/hinges, highest RPM in the game is 60
-* 🔒 `TorsoTwistSensitivity` (1)
-  * Change how sensitive the torso twist rotor is
-* 🔒 `TorsoTwistMaxSpeed` (60)
-  * Change torso twist rotor max speeds (same rules apply as MaxRPM)
+* 🔒 `IndependentStep`
+  * Change the walk style into an "AT-AT", each leg moves forwards independently
+* 🔒 `TorsoTwistSensitivity`
+  * Change torso twist rotor max speeds
 
-#### Stablization / Steering
+#### Stabilization / Steering
 
-* 🔒 `SteeringSensitivity` (5)
+* 🔒 `TurnSpeed` (5)
   * Changes how fast steering is: x / 60th speed, so 30 is half max power/rpm
 * 🔒 `SteeringTakesPriority` (true)
   * Make the turning animation take priority over the walking one, useful for spideroid-like mechs
@@ -83,7 +62,7 @@ Here is a list of all configurations and their settings. Values wrapped in (pare
 * 🔒 `RemoteControlName` (auto)
   * If not auto, specify a remote control, otherwise pick the main remote control
 
-#### Debug
+#### Diagnostics
 
 * 🔒 `ShowStats` (false)
   * Show runtime statistics in programmable block echo
@@ -92,28 +71,40 @@ Here is a list of all configurations and their settings. Values wrapped in (pare
 
 ### Leg
 
-* ✏ `LegType` (1)
+See [legs](https://github.com/AfterAStorm/MechControl/wiki/Legs) for more information on each option.
+
+* ✏ `LegType` (autotype)
   * The leg type, defined as:
     * 1 = Humanoid
-    * 2 = Chickenwalker
+    * 2 = Chicken walker
     * 3 = Spideroid
     * 4 = Crab
     * 5 = Digitigrade
-* 🔒 `HipOffsets` (0)
-* 🔒 `KneeOffsets` (0)
-* 🔒 `FootOffsets` (0)
-* 🔒 `QuadOffsets` (0)
-  * Specifies leg-specific offsets for all associated joints
-* ✏ `StepLength` (1)
-  * How far the leg steps forwards/backwards, acts as a multiplier
-* ✏ `StepHeight` (1)
-  * How far the leg lifts up, acts as a multiplier
-* ✏ `WalkSpeed` (1)
-  * Change how fast the legs walk, to change all at once, use the global WalkCycleSpeed setting, acts as a multiplier
-* ✏ `CrouchSpeed` (1)
+    * 6 = Prismatic
+* ✏ `StandingHeight` (standingheight)
+  * This changes how high the legs stand, acts as a multiplier
+* ✏ `StandingLean` (standinglean)
+  * How far the foot "leans" in/out, lean is not a good word for it, but you decided on it!
+* ✏ `StandingWidth` (standingwidth)
+  * How far the foot strafes in/out, ex: power stance
+* ✏ `StepLength` (steplength)
+  * How far the leg steps forwards/backwards, based on the leg's size
+* ✏ `StepHeight` (stepheight)
+  * How far the leg lifts up, based on the leg's size
+* ✏ `WalkSpeed` (stepspeed)
+  * Change how fast the legs walk, acts as a multiplier
+* ✏ `CrouchSpeed` (crouchspeed)
   * Change how fast the legs crouch, acts as a multiplier
-* 🔒 `ThighLength` (2.5)
-* 🔒 `CalfLength` (2.5)
-  * Change thigh and calf lengths, used in inverse kinematic calculations
-    * > **EXPERIMENTAL:** Set it to 0 to automatically find it
+* 🔒 `HipOffsets`
+* 🔒 `KneeOffsets`
+* 🔒 `FootOffsets`
+* 🔒 `QuadOffsets`
+* 🔒 `StrafeOffsets`
+  * Specifies leg-specific offsets for all associated joints
+* 🔒 `ThighLength`
+* 🔒 `CalfLength`
+* 🔒 `AnkleLength`
+  * Change thigh/calf/ankle lengths, used in inverse kinematic calculations
+  * If set to "auto", MCS will attempt to find it itself
+  * if you want weirder legs or it's not finding it properly, set it yourself in meters
 
