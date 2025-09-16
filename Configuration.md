@@ -93,7 +93,7 @@ See [legs](https://github.com/AfterAStorm/MechControl/wiki/Legs) for more inform
   * How far the leg lifts up, based on the leg's size
 * ✏ `StandingDistance` (standingdistance)
   * How far the leg is distanced, leg specific
-* ✏ `WalkSpeed` (stepspeed)
+* ✏ `StepSpeed` (stepspeed)
   * Change how fast the legs walk, acts as a multiplier
 * ✏ `CrouchSpeed` (crouchspeed)
   * Change how fast the legs crouch, acts as a multiplier
