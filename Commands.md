@@ -62,7 +62,9 @@ Any argument not stated here will be explained in the command's description.
 ### Joints & Arms
 
 * `twist [degrees]`
-  * Set the torso twist rotors to go to the degrees specified 0 to 360, by default 0
+  * Set the torso twist rotors to go to the degrees specified 0 to 360, by default 0 if no value is provided
+  * This also follows the `[value]` standard, so ex: `twist =0` to zero, `twist +5` to add 5 to the **current rotation**
+  * Additive/subtractive rotations are based on the current twist(s) average rotation, not the current target rotation 
 * `arm`
   * Reset arms to their default zeros
 * `armcontrol [toggle]`
