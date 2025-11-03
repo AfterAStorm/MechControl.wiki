@@ -42,6 +42,7 @@ Each leg group has it's own configuration that includes leg type, offsets, and e
 * 🔄 `q`uad
   * For 4 pieced mechs such as spiders or digitigrade
 * 🔄 `s`trafe
+* 🔄 `t`urn
 
 ### Arms
 
@@ -73,4 +74,4 @@ For timer blocks, there is events you can listen for, and are all [detailed here
 * 🔄 `tt` (torso twist)
 * 📷 `c`amera
 * 💪 `hy`draulic (pistons)
-* 🧲 `m`agnet (unused)
+* 🧲 `m`agnet
