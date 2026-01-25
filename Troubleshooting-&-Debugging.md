@@ -12,7 +12,7 @@ Before we head into looking at the *raw data* produced by MCS, here as some trou
 
 ## Enabling debug mode
 
-MCS looks for a Text Panel named ``MCS_Debug`` on the grid to spit logs into. It can output to the Echo (custom info on the terminal screen) if no text panel is present, but it's very hard to read and also incredibly laggy.
+MCS looks for a Text Panel named ``MCS_Debug`` on the grid to spit logs into.
 
 To "enable" debug mode, you can run the command `debug`. If the logs don't display on the text panel, make sure you `reload` before-hand!
 
@@ -55,13 +55,13 @@ May display a message indicating no reference cockpit (needs a controlled cockpi
 ### Legs
 
 (for each leg)
-`# L/R <joint>` > How many of each joint there is, simple enough
-`<appendage> Length` > The current appendage length, the value is final value, the value in parenthesis is the value set by the configuration
-`Step` > The current animation step: [0, 1]
-`Camera Offsets` > If applicable, left/right offsets (in meters)
-`Flying Angles` > Vtol vector offset as described above
-`<direction> Target` > The target of the <direction> foot in meters described as <X, Y, Z>
-`<joint> Angle` > The target **degrees** of any joint
+* `# L/R <joint>` > How many of each joint there is, simple enough
+* `<appendage> Length` > The current appendage length, the value is final value, the value in parenthesis is the value set by the configuration
+* `Step` > The current animation step: [0, 1]
+* `Camera Offsets` > If applicable, left/right offsets (in meters)
+* `Flying Angles` > Vtol vector offset as described above
+* `<direction> Target` > The target of the <direction> foot in meters described as <X, Y, Z>
+* `<joint> Angle` > The target **degrees** of any joint
 
 ### Timers
 
