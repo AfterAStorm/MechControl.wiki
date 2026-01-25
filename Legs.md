@@ -45,7 +45,7 @@ For optimal performance, and for other reasons, some of the optimal layouts for 
   * Based on the standing height, so a StepHeight of 50% and StandingHeight of 80% means when lifted, the "StandingHeight" will be 40%.
   * OR: How much of the standing height to lift, so 10% means 10% of the StandingHeight will be lifted
 * StepLength
-* StrafeDistance
+* StrafeLength
   * Based on the maximum length the leg can extend horizontally based on the StandingHeight (intersection of circles) 
 * StandingDistance
   * For DIGI: Based on StandingHeight, tricky to explain; just try it out!
