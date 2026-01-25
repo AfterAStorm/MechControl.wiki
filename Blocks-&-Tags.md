@@ -52,15 +52,19 @@ Each leg group has it's own configuration that includes leg type, offsets, and e
 ### Thrusters & VTOL
 
 * 🚀 `th`ruster
-* 🔄 `vy` (vtol yaw)
-* 🔄 `vp` (vtol pitch)
-* 🔄 `vr` (vtol roll)
+* 🔄 `vy` (vtol yaw, mouse left/right)
+* 🔄 `vp` (vtol pitch, mouse up/down)
+* 🔄 `vt` (vtol turn)
+* 🔄 `vf` (vtol forward/backward)
+* 🔄 `vs` (vtol strafe)
+* 🔄 `vv` (vtol vertical)
 
 ### Stabilization
 
 * 🌌 `gy` (yaw / azimuth)
 * 🌌 `gp` (pitch / elevation)
 * 🌌 `gr` (roll)
+* 🌌 `gs` (stop)
 * 🪐 `gg` (3 axis)
 
 ### Timerblocks
