@@ -62,11 +62,6 @@ Here is a list of all configurations and their settings. Values wrapped in (pare
 * 🔒 `RemoteControlName` (auto)
   * If not auto, specify a remote control, otherwise pick the main remote control
 
-#### Diagnostics
-
-* 🔒 `ShowStats` (false)
-  * Show runtime statistics in programmable block echo
-
 ---
 
 ### Leg
@@ -93,6 +88,12 @@ See [legs](https://github.com/AfterAStorm/MechControl/wiki/Legs) for more inform
   * How far the leg lifts up, based on the leg's size
 * ✏ `StandingDistance` (standingdistance)
   * How far the leg is distanced, leg specific
+* 🔒 `TurnLength`
+  * How far the leg turns
+* ✏ `StrafeLength` (strafelength)
+  * How far the leg steps left/right, based on the leg's size
+* ✏ `CrouchHeight` (crouchheight)
+  * This changes how far the leg crouches, based on the StandingHeight (e.g. 50% CrouchHeight will go 50% the length of the StandingHeight)
 * ✏ `StepSpeed` (stepspeed)
   * Change how fast the legs walk, acts as a multiplier
 * ✏ `CrouchSpeed` (crouchspeed)
@@ -109,4 +110,7 @@ See [legs](https://github.com/AfterAStorm/MechControl/wiki/Legs) for more inform
   * Change thigh/calf/ankle lengths, used in inverse kinematic calculations
   * If set to "auto", MCS will attempt to find it itself
   * if you want weirder legs or it's not finding it properly, set it yourself in meters
+* 🔒 `VtolActive`
+  * Determines whether the legs participate in VTOL (hips/strafe angles)
+  * When disabled, legs are **not** disabled, and just stand idle
 
