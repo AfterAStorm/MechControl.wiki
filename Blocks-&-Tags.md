@@ -33,6 +33,7 @@ Each leg group has it's own configuration that includes leg type, offsets, and e
 🧲 - Magnetic plate / Landing gear
 📷 - Camera
 💪 - Piston
+🤖 - AI Flight Movement
 
 ### Legs
 
@@ -58,6 +59,7 @@ Each leg group has it's own configuration that includes leg type, offsets, and e
 * 🔄 `vf` (vtol forward/backward)
 * 🔄 `vs` (vtol strafe)
 * 🔄 `vv` (vtol vertical)
+* 🤖 `ai` (ai flight movement)
 
 ### Stabilization
 
@@ -71,7 +73,7 @@ Each leg group has it's own configuration that includes leg type, offsets, and e
 
 * ⏰ `tb:<event>:[specific]`
 
-For timer blocks, there is events you can listen for, and are all [detailed here](https://github.com/AfterAStorm/MechControl/wiki/Timerblocks).
+With timer blocks there are events you can listen for [detailed here](https://github.com/AfterAStorm/MechControl/wiki/Timerblocks).
 
 ### Miscellaneous
 
@@ -79,3 +81,4 @@ For timer blocks, there is events you can listen for, and are all [detailed here
 * 📷 `c`amera
 * 💪 `hy`draulic (pistons)
 * 🧲 `m`agnet
+* 🔄/💪 `am` animation group
