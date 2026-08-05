@@ -50,7 +50,7 @@ Any argument not stated here will be explained in the command's description.
   * Finds all blocks based on cockpit's position (relative to the cockpit's forward/backwards)
   * > **NOTE:** Doesn't support strafe/turn joints
 * `autotype <type>`
-  * Automatically retype all legs, want to switch to Chicken walker? Use `autotype 2`
+  * Automatically retype all legs, want to switch to Chicken walker? Use `autotype =2`
 
 ### Movement
 
@@ -87,6 +87,26 @@ Any argument not stated here will be explained in the command's description.
 * `hover [toggle]`
   * Toggle thruster mode, default toggles between Override and Hover, otherwise, on is hover, off is override
 
+### Poses
+
+* `pose [action] [...]`
+  * `pose create [name] [group]`
+    * Create an animation with name (case insensitive); optionally specify which AM#+ joints to add it to
+  * `pose delete [name]`
+    * Delete an animation with name (case insensitive) that's present in any AM#+ joints
+  * `pose record [name]`
+    * Add a new frame to an animation with name (case insensitive) that's present in any AM#+ joints
+    * The Time of the keyframe is just the total count of keyframes, e.g. new keyframe 2 will have time of 2
+  * `pose play [name] [looped]`
+    * Play an animation with name (case insensitive), optionally looped; triggers appropriate timerblocks
+    * e.g.: `pose play punch`, `pose play dance looped`
+  * `pose stop [name]`
+    * Stop an animation with name (case insensitive); triggers appropriate timerblocks
+  * `pose set [name] [frame] [time=#] [easing=#]`
+    * Set properties of specific frames for an animation by name (case insensitive)
+    * e.g.: `pose set punch 1 time=2.5 easing=circular` sets the time to `2.5` and easing to `circular` on frame one for animation `punch`
+    * e.g.: `pose set punch 3 easing=circular-out` sets the easing to `circular-out` on frame three for animation `punch`
+
 ### Joints & Arms
 
 * `twist [degrees]`
@@ -105,6 +125,10 @@ Any argument not stated here will be explained in the command's description.
   * Toggle stabilization control
 * `magnets [toggle]`
   * Toggle magnets
+* `independentstep [toggle]`
+  * Toggle IndependentStep
+* `syncstep [toggle]`
+  * Toggle SyncStep
 
 ### Settings
 
